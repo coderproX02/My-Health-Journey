@@ -1,0 +1,23 @@
+[
+  {
+    "id": "p1",
+    "title": "Morning Routines",
+    "text": "Many people start their day with a routine. They might drink a glass of water, stretch, and make a healthy breakfast. Having a routine can help you feel prepared and focused for the tasks ahead.",
+    "questions": [
+      { "q": "What is one benefit of having a routine?", "options": ["It makes you hungry", "It helps you focus", "It wastes time", "It keeps you awake at night"], "answerIndex": 1 },
+      { "q": "What might people do after waking up?", "options": ["Eat dessert", "Stretch", "Go to a concert", "Drive to work immediately"], "answerIndex": 1 },
+      { "q": "What is the main idea of the passage?", "options": ["How to cook breakfast", "Why routines are boring", "Benefits of morning routines", "A story about a concert"], "answerIndex": 2 }
+    ]
+  },
+  {
+    "id": "p2",
+    "title": "Learning a Language",
+    "text": "Learning a new language takes time and patience. Practicing a little every day is more effective than studying a lot only once a week. Listening, speaking, reading, and writing are all important skills to develop.",
+    "questions": [
+      { "q": "What helps learning a language?", "options": ["Studying once a month", "Practicing a little daily", "Avoiding speaking", "Only reading books"], "answerIndex": 1 },
+      { "q": "Which skills are important?", "options": ["Only writing", "Only reading", "All four main skills", "Only listening"], "answerIndex": 2 },
+      { "q": "What is required besides time?", "options": ["Patience", "Money", "Travel", "Luck"], "answerIndex": 0 }
+    ]
+  }
+]
+

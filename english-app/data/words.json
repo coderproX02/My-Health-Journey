@@ -1,0 +1,23 @@
+[
+  { "id": "w1", "word": "apple", "meaning": "a round fruit with red or green skin", "example": "She ate an apple for lunch." },
+  { "id": "w2", "word": "book", "meaning": "a written work printed on pages bound together", "example": "He is reading a book." },
+  { "id": "w3", "word": "quick", "meaning": "moving fast or doing something in a short time", "example": "The quick fox jumped." },
+  { "id": "w4", "word": "beautiful", "meaning": "pleasing the senses or mind aesthetically", "example": "It is a beautiful day." },
+  { "id": "w5", "word": "journey", "meaning": "an act of traveling from one place to another", "example": "The journey took three days." },
+  { "id": "w6", "word": "consider", "meaning": "think carefully about something", "example": "Consider the options before deciding." },
+  { "id": "w7", "word": "improve", "meaning": "make or become better", "example": "Practice helps you improve." },
+  { "id": "w8", "word": "challenge", "meaning": "a difficult task or problem", "example": "Learning a language is a challenge." },
+  { "id": "w9", "word": "achieve", "meaning": "successfully bring about or reach a desired objective", "example": "You can achieve your goals." },
+  { "id": "w10", "word": "curious", "meaning": "eager to know or learn something", "example": "She is curious about science." },
+  { "id": "w11", "word": "delicious", "meaning": "highly pleasant to the taste", "example": "The cake was delicious." },
+  { "id": "w12", "word": "efficient", "meaning": "achieving maximum productivity with minimum wasted effort", "example": "An efficient process saves time." },
+  { "id": "w13", "word": "frequent", "meaning": "occurring or done many times at short intervals", "example": "Frequent breaks can help focus." },
+  { "id": "w14", "word": "notion", "meaning": "a conception of or belief about something", "example": "He rejected the notion." },
+  { "id": "w15", "word": "persuade", "meaning": "cause someone to do something through reasoning", "example": "She tried to persuade him." },
+  { "id": "w16", "word": "relevant", "meaning": "closely connected or appropriate to the matter", "example": "Keep the examples relevant." },
+  { "id": "w17", "word": "scarce", "meaning": "insufficient for the demand; rare", "example": "Water is scarce in the desert." },
+  { "id": "w18", "word": "thorough", "meaning": "complete with regard to every detail", "example": "He gave a thorough explanation." },
+  { "id": "w19", "word": "vivid", "meaning": "producing powerful feelings or strong images", "example": "She has vivid memories." },
+  { "id": "w20", "word": "yield", "meaning": "produce or provide; give way to arguments", "example": "The farm can yield enough crops." }
+]
+

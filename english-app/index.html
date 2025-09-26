@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="English learning app: flashcards, quizzes, listening, speaking, and reading." />
+    <title>English Learner</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">English Learner</div>
+      <nav class="nav" aria-label="Primary">
+        <a href="#/" data-route="home" class="nav-link">Home</a>
+        <a href="#/flashcards" data-route="flashcards" class="nav-link">Flashcards</a>
+        <a href="#/quiz" data-route="quiz" class="nav-link">Quiz</a>
+        <a href="#/listen" data-route="listen" class="nav-link">Listen</a>
+        <a href="#/speak" data-route="speak" class="nav-link">Speak</a>
+        <a href="#/reading" data-route="reading" class="nav-link">Reading</a>
+        <a href="#/settings" data-route="settings" class="nav-link">Settings</a>
+      </nav>
+      <div class="stats" aria-live="polite">
+        <span id="xpStat" title="Experience">XP: 0</span>
+        <span id="streakStat" title="Daily streak">Streak: 0</span>
+      </div>
+    </header>
+
+    <main id="app" class="container" tabindex="-1">
+      <noscript>
+        JavaScript is required for this app. Please enable it to continue.
+      </noscript>
+    </main>
+
+    <footer class="footer">
+      <span>Built with ❤️ for learning.</span>
+    </footer>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+  </html>
+
